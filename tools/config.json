@@ -1,0 +1,33 @@
+{
+ "n": 5724,
+ "name": "Oral History Curator",
+ "function": "oral history curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#bd93f9",
+ "layout": "tree",
+ "port": 57240,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (oral history interviews)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"50\" y=\"18\" width=\"20\" height=\"44\" rx=\"10\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\"/><path d=\"M36 52 q0 26 24 26 q24 0 24-26 M60 78 v20 M42 98 h36\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M26 40 q-6 12 0 24 M94 40 q6 12 0 24\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
